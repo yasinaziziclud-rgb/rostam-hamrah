@@ -20,6 +20,7 @@ Rostam is a pixel-art companion designed to make your workspace feel a little mo
 
 
 <div align="center">
+ <img src="assets/Annotation 2026-12-23 193625.png" width="15%" >
   <img src="assets/Annotation 2026-12-23 193555.png" width="15%" alt="Rostam Companion Banner">
 </div>
 
