@@ -1,0 +1,8 @@
+.rr-pet{position:fixed;z-index:30;direction:rtl;cursor:pointer;user-select:none;display:flex;flex-direction:column;align-items:center}
+.rr-pet[data-corner$="r"]{right:16px}.rr-pet[data-corner$="l"]{left:56px}
+.rr-pet[data-corner^="b"]{bottom:36px}.rr-pet[data-corner^="t"]{top:80px}
+.rr-pet canvas{image-rendering:pixelated}
+.rr-label{font-size:11px;color:var(--text-muted)}
+.rr-pet progress{width:110px;height:6px}
+.rr-bubble{max-width:200px;padding:6px 8px;font-size:12px;background:var(--background-secondary);border:2px solid var(--text-muted);color:var(--text-normal)}
+.rr-bubble:empty{display:none}
