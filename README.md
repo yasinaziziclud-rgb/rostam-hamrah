@@ -21,14 +21,16 @@ Rostam is a pixel-art companion designed to make your workspace feel a little mo
 
 <div align="center">
  <img src="assets/Annotation 2026-12-23 193625.png" width="15%" >
-  <img src="assets/Annotation 2026-12-23 193555.png" width="15%" alt="Rostam Companion Banner">
+  <img src="assets/assets/Annotation 2026-12-23 193820.png" width="15%" >
+ <img src="assets/Annotation 2026-12-23 193555.png" width="15%" alt="Rostam Companion Banner">
 </div>
 
 ---
 
-## 📥 Installation
+## setting
 
-Install Rostam Companion through the Obsidian Community Plugins browser once it becomes available.
+ <img src="assets/assets/Annotation 2026-12-23 193852.png" width="15%" >
+  <img src="assets/assets/Annotation 2026-12-23 193934.png" width="15%" >
 
 ---
 
