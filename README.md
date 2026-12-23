@@ -18,8 +18,7 @@ Rostam is a pixel-art companion designed to make your workspace feel a little mo
 
 ## 📸 Preview
 
-<!-- <img width="282" height="290" alt="image" src="https://github.com/user-attachments/assets/7ba2c006-6144-48e0-8ed6-52b859c44079" />
- -->
+Annotation 2026-12-23 193555.png
 
 ---
 
