@@ -40,4 +40,4 @@ Rostam Companion is an independent community project built for Obsidian users.
 
 ---
 
-**Made with ❤️ for the Obsidian community.**
+**Made by yasin azizi with ❤️ for the Obsidian community.**
